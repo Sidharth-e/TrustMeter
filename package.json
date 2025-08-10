@@ -1,0 +1,35 @@
+{
+  "name": "trustmeter-extension",
+  "version": "1.0.0",
+  "description": "A browser extension that dynamically creates UI to display trust scores and security information",
+  "main": "content.js",
+  "scripts": {
+    "build": "echo 'Extension ready for loading'",
+    "dev": "echo 'Make changes and reload in browser extensions page'",
+    "test": "echo 'Test by loading extension in browser'"
+  },
+  "keywords": [
+    "browser-extension",
+    "chrome-extension",
+    "firefox-addon",
+    "trust-score",
+    "security",
+    "ui",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/trustmeter-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/trustmeter-extension/issues"
+  },
+  "homepage": "https://github.com/yourusername/trustmeter-extension#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
